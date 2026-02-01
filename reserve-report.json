@@ -1,0 +1,9 @@
+{
+  "issuer": "GLDON Foundation",
+  "date": "2026-02-01",
+  "totalSupply": "1000000",
+  "goldReserveKg": "1000",
+  "ratio": "1 GLDON = 1 gram gold",
+  "auditor": "Independent Test Auditor",
+  "network": "Ethereum Sepolia"
+}
